@@ -1,5 +1,5 @@
 # Hi, I am Rashi Patel. 👋
-### Computer Science Student at University of Illinois at Chicago | Honor College Student | concentration - Software Engineering
+#### Computer Science Student at University of Illinois at Chicago | Honor College Student | concentration - Software Engineering
 
 <!--
 **rashi-codes-123/rashi-codes-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
