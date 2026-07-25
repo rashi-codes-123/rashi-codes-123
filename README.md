@@ -2,7 +2,7 @@
 
 ## About Me
 - Computer Science Student at University of Illinois at Chicago | Honor College Student | concentration - Software Engineering
-- Interested in web developement and algorithms.
+- Interested in Machine Learning and Algorithms.
 - I'm currently learning Data Structure Algorithms.
 
 ## Projects 
@@ -10,7 +10,12 @@
 - Tom&Jerry Mini-game
 
 ## Skills 
-- C++, Java, Javascript, HTML, CSS, Swift
+- C++, Java, Javascript, HTML, CSS, Swift, Python,
+
+## Connect with me
+Email: rashipatel5571@gmail.com
+LinkedIn: https://www.linkedin.com/in/rashi-patel07/  
+ 
 
 <!--
 **rashi-codes-123/rashi-codes-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
